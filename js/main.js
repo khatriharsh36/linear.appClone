@@ -137,3 +137,14 @@ function toggleFaq(btn) {
     btn.classList.add('open');
   }
 }
+
+// Smooth scroll for navbar links
+document.querySelectorAll('.nav-link-custom[href^="#"]').forEach(link => {
+  link.addEventListener('click', e => {
+    const target = link.getAttribute('href');
+    if (target !== '#') {
+      e.preventDefault();
+      document.querySelector(target)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
