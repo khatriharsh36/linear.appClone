@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Linear – The issue tracking tool you'll enjoy using</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="landing-body">
+
+  <nav class="navbar navbar-expand-lg landing-nav px-4 py-3">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <div class="logo-box"></div>
+      <span class="brand-name">Linear</span>
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <i class="bi bi-list text-light fs-4"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-2">
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">Features</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">Changelog</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">Customers</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">Blog</a></li>
+      </ul>
+      <div class="d-flex gap-3 align-items-center mt-3 mt-lg-0">
+        <a href="dashboard.html" class="nav-link-custom">Log in</a>
+        <a href="dashboard.html" class="btn btn-light btn-sm px-3 fw-semibold rounded-2">Sign up</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero-section text-center">
+    <div class="container">
+      <div class="hero-badge mb-4 d-inline-block">
+        <span><i class="bi bi-stars me-1"></i> Now with AI-powered workflows</span>
+      </div>
+      <h1 class="hero-title">Linear is a better way<br/>to build products</h1>
+      <p class="hero-sub mt-4">Meet the system for modern software development.<br/>Streamline issues, sprints, and product roadmaps.</p>
+      <div class="d-flex justify-content-center gap-3 mt-5 flex-wrap">
+        <a href="dashboard.html" class="btn btn-primary-custom px-4 py-2">Get started free</a>
+        <a href="dashboard.html" class="btn btn-outline-custom px-4 py-2">View demo</a>
+      </div>
+      <p class="mt-3 small" style="color:#666;">No credit card required</p>
+    </div>
+  </section>
+
+  <section class="preview-section">
+    <div class="container">
+      <div class="app-preview-wrapper mx-auto">
+        <div class="app-preview-bar d-flex align-items-center gap-2 px-3">
+          <span class="dot" style="background:#ff5f57"></span>
+          <span class="dot" style="background:#febc2e"></span>
+          <span class="dot" style="background:#28c840"></span>
+        </div>
+        <div class="app-preview-body d-flex">
+          <div class="preview-sidebar">
+            <div class="preview-team d-flex align-items-center gap-2 mb-3">
+              <div class="team-icon"></div>
+              <span>Harsh Khatri</span>
+            </div>
+            <ul class="preview-nav-list">
+              <li class="active"><i class="bi bi-house-door me-2"></i>Home</li>
+              <li><i class="bi bi-layers me-2"></i>Issues</li>
+              <li><i class="bi bi-arrow-repeat me-2"></i>Cycles</li>
+              <li><i class="bi bi-map me-2"></i>Roadmap</li>
+            </ul>
+          </div>
+          <div class="preview-main flex-grow-1">
+            <div class="preview-header">All Issues</div>
+            <div class="preview-issue">
+              <span class="issue-dot todo"></span>
+              <span class="issue-id">LIN-101</span>
+              <span class="issue-title-text">Implement drag and drop for board view</span>
+              <span class="ms-auto badge-priority high">High</span>
+            </div>
+            <div class="preview-issue">
+              <span class="issue-dot inprogress"></span>
+              <span class="issue-id">LIN-102</span>
+              <span class="issue-title-text">Fix sidebar collapse animation</span>
+              <span class="ms-auto badge-priority medium">Medium</span>
+            </div>
+            <div class="preview-issue">
+              <span class="issue-dot done"></span>
+              <span class="issue-id">LIN-103</span>
+              <span class="issue-title-text">Update onboarding flow design</span>
+              <span class="ms-auto badge-priority low">Low</span>
+            </div>
+            <div class="preview-issue">
+              <span class="issue-dot todo"></span>
+              <span class="issue-id">LIN-104</span>
+              <span class="issue-title-text">Add keyboard shortcuts panel</span>
+              <span class="ms-auto badge-priority high">High</span>
+            </div>
+            <div class="preview-issue">
+              <span class="issue-dot inprogress"></span>
+              <span class="issue-id">LIN-105</span>
+              <span class="issue-title-text">Refactor issue detail modal</span>
+              <span class="ms-auto badge-priority medium">Medium</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-md-3 col-sm-6">
+          <div class="stat-number">10,000+</div>
+          <div class="stat-label">Teams worldwide</div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="stat-number">5M+</div>
+          <div class="stat-label">Issues tracked</div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="stat-number">99.9%</div>
+          <div class="stat-label">Uptime SLA</div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="stat-number">&lt;50ms</div>
+          <div class="stat-label">Average response</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Built for speed and clarity</h2>
+        <p class="section-sub">Everything your team needs to ship faster.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 col-sm-6">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-lightning-charge"></i></div>
+            <h5>Blazing fast</h5>
+            <p>Linear is built with performance in mind. Every action feels instant.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-kanban"></i></div>
+            <h5>Board & List views</h5>
+            <p>Switch between board and list views depending on how your team works.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-graph-up"></i></div>
+            <h5>Roadmaps</h5>
+            <p>Plan and communicate your product direction with beautiful roadmaps.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-arrow-repeat"></i></div>
+            <h5>Cycles</h5>
+            <p>Run focused sprints with built-in cycle tracking and burn-down charts.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-people"></i></div>
+            <h5>Team collaboration</h5>
+            <p>Assign issues, mention teammates and keep everyone in sync.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-plug"></i></div>
+            <h5>Integrations</h5>
+            <p>Connect with GitHub, Slack, Figma and more tools you already use.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it Works -->
+  <section class="how-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">How Linear works</h2>
+        <p class="section-sub">Get started in minutes with our streamlined workflow.</p>
+      </div>
+      <div class="row g-5">
+        <div class="col-md-4">
+          <div class="how-step-number">01</div>
+          <h5 class="how-step-title">Create your workspace</h5>
+          <p class="how-step-desc">Set up your team and invite members. Customize workflows to match how you work.</p>
+        </div>
+        <div class="col-md-4">
+          <div class="how-step-number">02</div>
+          <h5 class="how-step-title">Track your issues</h5>
+          <p class="how-step-desc">Create issues, assign them to team members, and organize with labels and priorities.</p>
+        </div>
+        <div class="col-md-4">
+          <div class="how-step-number">03</div>
+          <h5 class="how-step-title">Ship faster</h5>
+          <p class="how-step-desc">Use cycles and roadmaps to plan sprints and communicate progress with stakeholders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="logos-section text-center">
+    <div class="container">
+      <p class="logos-label mb-4">Trusted by teams at</p>
+      <div class="d-flex justify-content-center align-items-center gap-5 flex-wrap">
+        <span class="logo-text">Vercel</span>
+        <span class="logo-text">Notion</span>
+        <span class="logo-text">Retool</span>
+        <span class="logo-text">Mercury</span>
+        <span class="logo-text">Loom</span>
+        <span class="logo-text">Pitch</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Loved by product teams</h2>
+        <p class="section-sub">See what people are saying about Linear.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <p class="testimonial-text">"Linear has completely transformed how we manage our product development. It's fast, beautiful, and just works."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SK</div>
+              <div>
+                <div class="author-name">Sarah Kim</div>
+                <div class="author-role">Product Manager, Vercel</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <p class="testimonial-text">"We switched from Jira and never looked back. Linear is exactly what modern teams need."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">MJ</div>
+              <div>
+                <div class="author-name">Mike Johnson</div>
+                <div class="author-role">Engineering Lead, Notion</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <p class="testimonial-text">"The keyboard shortcuts and speed make it feel like a native app. Our team productivity has doubled."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AC</div>
+              <div>
+                <div class="author-name">Alex Chen</div>
+                <div class="author-role">CTO, Retool</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="integrations-section text-center" id="integrations">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Works with your stack</h2>
+        <p class="section-sub">Connect Linear with the tools your team already loves.</p>
+      </div>
+      <div class="integrations-grid">
+        <div class="integration-card">
+          <div class="integration-icon" style="color:#fff"><i class="bi bi-github"></i></div>
+          <span>GitHub</span>
+        </div>
+        <div class="integration-card">
+          <div class="integration-icon" style="color:#4a154b"><i class="bi bi-slack"></i></div>
+          <span>Slack</span>
+        </div>
+        <div class="integration-card">
+          <div class="integration-icon" style="color:#f24e1e"><i class="bi bi-vector-pen"></i></div>
+          <span>Figma</span>
+        </div>
+        <div class="integration-card">
+          <div class="integration-icon" style="color:#2684ff"><i class="bi bi-justify-left"></i></div>
+          <span>Jira</span>
+        </div>
+        <div class="integration-card">
+          <div class="integration-icon" style="color:#ff7262"><i class="bi bi-layout-text-window"></i></div>
+          <span>Notion</span>
+        </div>
+        <div class="integration-card">
+          <div class="integration-icon" style="color:#eb4034"><i class="bi bi-git"></i></div>
+          <span>GitLab</span>
+        </div>
+        <div class="integration-card">
+          <div class="integration-icon" style="color:#0078d4"><i class="bi bi-microsoft-teams"></i></div>
+          <span>Teams</span>
+        </div>
+        <div class="integration-card">
+          <div class="integration-icon" style="color:#7c3aed"><i class="bi bi-send"></i></div>
+          <span>Zapier</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing-section" id="pricing">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Simple, transparent pricing</h2>
+        <p class="section-sub">Start free. Scale as you grow.</p>
+        <div class="pricing-toggle mt-4">
+          <span id="label-monthly" class="toggle-label active">Monthly</span>
+          <div class="toggle-switch mx-3" id="billing-toggle"><div class="toggle-knob"></div></div>
+          <span id="label-yearly" class="toggle-label">Yearly <span class="save-badge">Save 20%</span></span>
+        </div>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="pricing-card">
+            <div class="pricing-plan">Free</div>
+            <div class="pricing-price"><span class="price-amount" data-monthly="0" data-yearly="0">$0</span><span class="price-per">/mo</span></div>
+            <p class="pricing-desc">Perfect for individuals and small teams getting started.</p>
+            <ul class="pricing-features">
+              <li><i class="bi bi-check2"></i> Up to 3 members</li>
+              <li><i class="bi bi-check2"></i> 250 issues</li>
+              <li><i class="bi bi-check2"></i> Basic workflows</li>
+              <li><i class="bi bi-check2"></i> 1 active cycle</li>
+              <li class="muted"><i class="bi bi-x"></i> Analytics</li>
+              <li class="muted"><i class="bi bi-x"></i> Priority support</li>
+            </ul>
+            <a href="dashboard.html" class="btn btn-outline-custom w-100 mt-3">Get started free</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="pricing-card featured">
+            <div class="pricing-popular">Most Popular</div>
+            <div class="pricing-plan">Pro</div>
+            <div class="pricing-price"><span class="price-amount" data-monthly="12" data-yearly="10">$12</span><span class="price-per">/mo per member</span></div>
+            <p class="pricing-desc">For growing teams that need more power and flexibility.</p>
+            <ul class="pricing-features">
+              <li><i class="bi bi-check2"></i> Unlimited members</li>
+              <li><i class="bi bi-check2"></i> Unlimited issues</li>
+              <li><i class="bi bi-check2"></i> Advanced workflows</li>
+              <li><i class="bi bi-check2"></i> Unlimited cycles</li>
+              <li><i class="bi bi-check2"></i> Analytics & reports</li>
+              <li class="muted"><i class="bi bi-x"></i> Priority support</li>
+            </ul>
+            <a href="dashboard.html" class="btn btn-primary-custom w-100 mt-3">Start Pro trial</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="pricing-card">
+            <div class="pricing-plan">Enterprise</div>
+            <div class="pricing-price"><span class="price-amount" data-monthly="25" data-yearly="20">$25</span><span class="price-per">/mo per member</span></div>
+            <p class="pricing-desc">For large teams that need security, compliance, and support.</p>
+            <ul class="pricing-features">
+              <li><i class="bi bi-check2"></i> Everything in Pro</li>
+              <li><i class="bi bi-check2"></i> SSO & SAML</li>
+              <li><i class="bi bi-check2"></i> Audit logs</li>
+              <li><i class="bi bi-check2"></i> Custom roles</li>
+              <li><i class="bi bi-check2"></i> Analytics & reports</li>
+              <li><i class="bi bi-check2"></i> Priority support</li>
+            </ul>
+            <a href="dashboard.html" class="btn btn-outline-custom w-100 mt-3">Contact sales</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <p class="section-sub">Everything you need to know about Linear.</p>
+      </div>
+      <div class="faq-list mx-auto">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Is Linear really free to start? <i class="bi bi-chevron-down ms-auto"></i>
+          </button>
+          <div class="faq-answer">Yes. The Free plan is free forever with no credit card required. You can upgrade anytime as your team grows.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Can I migrate from Jira or GitHub Issues? <i class="bi bi-chevron-down ms-auto"></i>
+          </button>
+          <div class="faq-answer">Absolutely. Linear has built-in importers for Jira, GitHub Issues, Asana, and more. Migration takes just a few minutes.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            How does billing work for teams? <i class="bi bi-chevron-down ms-auto"></i>
+          </button>
+          <div class="faq-answer">Billing is per member, per month. You're only charged for active members. Guests and viewers are always free.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Does Linear support keyboard shortcuts? <i class="bi bi-chevron-down ms-auto"></i>
+          </button>
+          <div class="faq-answer">Yes, Linear is built keyboard-first. Press <kbd>?</kbd> anywhere in the app to see the full shortcuts panel.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Is there a desktop app? <i class="bi bi-chevron-down ms-auto"></i>
+          </button>
+          <div class="faq-answer">Yes. Linear has native desktop apps for macOS and Windows, as well as a full-featured web app.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            How secure is my data? <i class="bi bi-chevron-down ms-auto"></i>
+          </button>
+          <div class="faq-answer">Linear is SOC 2 Type II certified. All data is encrypted at rest and in transit. Enterprise plans include SSO, SAML, and audit logs.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section text-center">
+    <div class="container">
+      <h2 class="section-title">Start building with Linear</h2>
+      <p class="section-sub mt-3">Join thousands of teams shipping better products.</p>
+      <a href="dashboard.html" class="btn btn-primary-custom px-5 py-2 mt-4">Get started for free</a>
+    </div>
+  </section>
+
+  <footer class="landing-footer">
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <div class="logo-box"></div>
+            <span class="brand-name">Linear</span>
+          </div>
+          <p style="color:#555;font-size:0.85rem;line-height:1.6;">The issue tracking tool you'll enjoy using. Built for modern software teams.</p>
+        </div>
+        <div class="col-md-3">
+          <div class="footer-heading">Product</div>
+          <div class="footer-links d-flex flex-column gap-2">
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Changelog</a>
+            <a href="#">Roadmap</a>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="footer-heading">Company</div>
+          <div class="footer-links d-flex flex-column gap-2">
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+            <a href="#">Customers</a>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="footer-heading">Legal</div>
+          <div class="footer-links d-flex flex-column gap-2">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Security</a>
+            <a href="#">Status</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom mt-5 pt-4">
+        <p style="color:#444;font-size:0.8rem;text-align:center;margin:0;">© 2024 Linear. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

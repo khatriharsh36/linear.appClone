@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Linear – Dashboard</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="dashboard-body">
+
+  <aside class="sidebar">
+    <div class="sidebar-team">
+      <div class="logo-box"></div>
+      <span>Harsh Khatri</span>
+    </div>
+
+    <span class="sidebar-section-label">Workspace</span>
+    <a class="sidebar-link active" href="#" data-view="issues">
+      <i class="bi bi-layers"></i> Issues
+    </a>
+    <a class="sidebar-link" href="#" data-view="cycles">
+      <i class="bi bi-arrow-repeat"></i> Cycles
+    </a>
+    <a class="sidebar-link" href="#" data-view="roadmap">
+      <i class="bi bi-map"></i> Roadmap
+    </a>
+
+    <span class="sidebar-section-label">My Work</span>
+    <a class="sidebar-link" href="#" data-view="my-issues">
+      <i class="bi bi-person-check"></i> My Issues
+    </a>
+    <a class="sidebar-link" href="#">
+      <i class="bi bi-bookmark"></i> Favorites
+    </a>
+
+    <div class="mt-auto pt-3">
+      <a class="sidebar-link" href="index.html">
+        <i class="bi bi-box-arrow-left"></i> Back to Home
+      </a>
+    </div>
+  </aside>
+
+  <div class="main-content">
+    <div class="topbar">
+      <span class="topbar-title" id="view-title">All Issues</span>
+      <div class="topbar-actions">
+        <button class="btn-icon" id="btn-filter"><i class="bi bi-funnel"></i> Filter</button>
+        <button class="btn-icon active" id="btn-list-view"><i class="bi bi-list-ul"></i></button>
+        <button class="btn-icon" id="btn-board-view"><i class="bi bi-kanban"></i></button>
+        <button class="btn-icon" data-bs-toggle="modal" data-bs-target="#newIssueModal" style="background:#5e6ad2;border-color:#5e6ad2;color:#fff;">
+          <i class="bi bi-plus"></i> New Issue
+        </button>
+      </div>
+    </div>
+
+    <div class="issues-container" id="list-view">
+      <div class="issue-group-header">
+        <span class="issue-dot todo" style="width:8px;height:8px;border-radius:50%;background:#555;display:inline-block;"></span>
+        Todo &nbsp;<span class="text-muted">4</span>
+      </div>
+      <div class="issue-row">
+        <span class="issue-status status-todo"></span>
+        <span class="issue-key">LIN-101</span>
+        <span class="issue-name">Implement drag and drop for board view</span>
+        <span class="label-badge">Feature</span>
+        <span class="priority-badge priority-high">High</span>
+        <div class="assignee-avatar">JD</div>
+      </div>
+      <div class="issue-row">
+        <span class="issue-status status-todo"></span>
+        <span class="issue-key">LIN-104</span>
+        <span class="issue-name">Add keyboard shortcuts panel</span>
+        <span class="label-badge">Feature</span>
+        <span class="priority-badge priority-high">High</span>
+        <div class="assignee-avatar">AS</div>
+      </div>
+      <div class="issue-row">
+        <span class="issue-status status-todo"></span>
+        <span class="issue-key">LIN-107</span>
+        <span class="issue-name">Add dark mode toggle in settings</span>
+        <span class="label-badge">Feature</span>
+        <span class="priority-badge priority-medium">Medium</span>
+        <div class="assignee-avatar">RK</div>
+      </div>
+      <div class="issue-row">
+        <span class="issue-status status-todo"></span>
+        <span class="issue-key">LIN-108</span>
+        <span class="issue-name">Optimize search performance</span>
+        <span class="label-badge">Improvement</span>
+        <span class="priority-badge priority-low">Low</span>
+        <div class="assignee-avatar">MK</div>
+      </div>
+
+      <div class="issue-group-header">
+        <span style="width:8px;height:8px;border-radius:50%;background:#5e6ad2;display:inline-block;"></span>
+        In Progress &nbsp;<span class="text-muted">3</span>
+      </div>
+      <div class="issue-row">
+        <span class="issue-status status-inprogress"></span>
+        <span class="issue-key">LIN-102</span>
+        <span class="issue-name">Fix sidebar collapse animation</span>
+        <span class="label-badge">Bug</span>
+        <span class="priority-badge priority-medium">Medium</span>
+        <div class="assignee-avatar">JD</div>
+      </div>
+      <div class="issue-row">
+        <span class="issue-status status-inprogress"></span>
+        <span class="issue-key">LIN-105</span>
+        <span class="issue-name">Refactor issue detail modal</span>
+        <span class="label-badge">Improvement</span>
+        <span class="priority-badge priority-medium">Medium</span>
+        <div class="assignee-avatar">MK</div>
+      </div>
+      <div class="issue-row">
+        <span class="issue-status status-inprogress"></span>
+        <span class="issue-key">LIN-109</span>
+        <span class="issue-name">Add export to CSV functionality</span>
+        <span class="label-badge">Feature</span>
+        <span class="priority-badge priority-high">High</span>
+        <div class="assignee-avatar">AS</div>
+      </div>
+
+      <div class="issue-group-header">
+        <span style="width:8px;height:8px;border-radius:50%;background:#28c840;display:inline-block;"></span>
+        Done &nbsp;<span class="text-muted">3</span>
+      </div>
+      <div class="issue-row">
+        <span class="issue-status status-done"></span>
+        <span class="issue-key">LIN-103</span>
+        <span class="issue-name">Update onboarding flow design</span>
+        <span class="label-badge">Design</span>
+        <span class="priority-badge priority-low">Low</span>
+        <div class="assignee-avatar">AS</div>
+      </div>
+      <div class="issue-row">
+        <span class="issue-status status-done"></span>
+        <span class="issue-key">LIN-106</span>
+        <span class="issue-name">Setup CI/CD pipeline</span>
+        <span class="label-badge">DevOps</span>
+        <span class="priority-badge priority-high">High</span>
+        <div class="assignee-avatar">JD</div>
+      </div>
+      <div class="issue-row">
+        <span class="issue-status status-done"></span>
+        <span class="issue-key">LIN-110</span>
+        <span class="issue-name">Write API documentation</span>
+        <span class="label-badge">Documentation</span>
+        <span class="priority-badge priority-medium">Medium</span>
+        <div class="assignee-avatar">RK</div>
+      </div>
+    </div>
+
+    <div class="issues-container d-none" id="board-view" style="padding:24px;overflow-x:auto;">
+      <div class="d-flex gap-3" style="min-width:700px;">
+        <div class="flex-fill" style="min-width:200px;">
+          <div class="mb-3" style="font-size:0.8rem;color:#555;font-weight:600;text-transform:uppercase;letter-spacing:1px;">Todo</div>
+          <div class="d-flex flex-column gap-2" id="board-todo"></div>
+        </div>
+        <div class="flex-fill" style="min-width:200px;">
+          <div class="mb-3" style="font-size:0.8rem;color:#5e6ad2;font-weight:600;text-transform:uppercase;letter-spacing:1px;">In Progress</div>
+          <div class="d-flex flex-column gap-2" id="board-inprogress"></div>
+        </div>
+        <div class="flex-fill" style="min-width:200px;">
+          <div class="mb-3" style="font-size:0.8rem;color:#28c840;font-weight:600;text-transform:uppercase;letter-spacing:1px;">Done</div>
+          <div class="d-flex flex-column gap-2" id="board-done"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade modal-dark" id="newIssueModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h6 class="modal-title">Create Issue</h6>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label class="form-label">Title</label>
+            <input type="text" class="form-control" id="issue-title-input" placeholder="Issue title"/>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Description</label>
+            <textarea class="form-control" id="issue-desc-input" rows="3" placeholder="Add a description..."></textarea>
+          </div>
+          <div class="row g-3">
+            <div class="col-6">
+              <label class="form-label">Status</label>
+              <select class="form-select" id="issue-status-input">
+                <option value="todo">Todo</option>
+                <option value="inprogress">In Progress</option>
+                <option value="done">Done</option>
+              </select>
+            </div>
+            <div class="col-6">
+              <label class="form-label">Priority</label>
+              <select class="form-select" id="issue-priority-input">
+                <option value="high">High</option>
+                <option value="medium">Medium</option>
+                <option value="low">Low</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-sm btn-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button class="btn btn-sm btn-primary-custom px-4" id="create-issue-btn">Create Issue</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
